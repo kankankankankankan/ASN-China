@@ -1,5 +1,5 @@
 // ASN Information in US. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-05 22:37:11
+// Last Updated: UTC 2026-12-06 22:39:28
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,6939 // Hurricane Electric LLC
@@ -279,7 +279,7 @@ IP-ASN,46450 // Pilot Fiber, Inc.
 IP-ASN,30286 // LEXISNEXIS RISK SOLUTIONS INC.
 IP-ASN,22296 // Vorsk LLC
 IP-ASN,62296 // Vital Network Group, LLC
-IP-ASN,13807 // Great Plains Communications LLC
+IP-ASN,13807 // Rightfiber
 IP-ASN,27552 // TowardEX Technologies International, Inc.
 IP-ASN,21738 // Rozint
 IP-ASN,7843 // Charter Communications Inc
@@ -6374,7 +6374,7 @@ IP-ASN,31844 // Tafferer Trading LLC
 IP-ASN,31841 // NEW KNOXVILLE TELEPHONE COMPANY
 IP-ASN,31835 // Contour Networks
 IP-ASN,31822 // City University of New York
-IP-ASN,31817 // Progress Software Corp - CSG
+IP-ASN,31817 // Progress Software Corporation
 IP-ASN,31814 // FlightSafety International
 IP-ASN,31793 // Hotwire Communications
 IP-ASN,31788 // Poppy Inc
@@ -14721,7 +14721,7 @@ IP-ASN,400498 // Brad Peabody LLC
 IP-ASN,400490 // Two Bit Hacks, LLC
 IP-ASN,400488 // iZone Broadband LLC.
 IP-ASN,400485 // Apogee Telecom Inc.
-IP-ASN,400483 // Apogee Telecom Inc.
+IP-ASN,400483 // Boldyn Networks Higher Ed LLC
 IP-ASN,400477 // Alaska Court System
 IP-ASN,400474 // GhostFiber
 IP-ASN,400473 // Jenco Wireless, LLC
