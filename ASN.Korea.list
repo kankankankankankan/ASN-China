@@ -1,5 +1,5 @@
 // ASN Information in Korea. (https://bgp.he.net/country/KR)
-// Last Updated: UTC 2026-12-06 22:39:40
+// Last Updated: UTC 2026-12-08 04:50:14
 // Generated from config/asn_countries.json
 
 IP-ASN,1237 // KISTI
@@ -119,6 +119,7 @@ IP-ASN,9683 // Seoul Facilities Corporation
 IP-ASN,9684 // HANWHA Corp. Information Service div.
 IP-ASN,9685 // KOAT
 IP-ASN,9686 // SungKyunKwan University (SKKU)
+IP-ASN,9687 // Korea Advanced Institute of Science and Technology
 IP-ASN,9688 // LG DACOM Corporation
 IP-ASN,9689 // SK Broadband Co Ltd
 IP-ASN,9690 // SMARTRO
@@ -210,6 +211,7 @@ IP-ASN,9957 // KINX
 IP-ASN,9958 // kakaogames
 IP-ASN,9959 // KOREA STOCK EXCHANGE
 IP-ASN,9960 // IM Bank
+IP-ASN,9961 // KoreaFederationOfSavingsBanks
 IP-ASN,9962 // Sunchon National University
 IP-ASN,9966 // TaeguTec
 IP-ASN,9967 // kbcard
@@ -692,6 +694,7 @@ IP-ASN,55591 // Korea Institute for Curriculum and Evaluation
 IP-ASN,55592 // Korea Data Telecommunication Co., Ltd.
 IP-ASN,55593 // netmarble
 IP-ASN,55594 // KOOKMIN BANK
+IP-ASN,55595 // American International Assurance Company Korea
 IP-ASN,55596 // Gachon University Gil Hospital
 IP-ASN,55597 // National Cancer Center
 IP-ASN,55598 // Korea Environmental Technology   Industry Institute
@@ -759,6 +762,7 @@ IP-ASN,131827 // jejubank
 IP-ASN,131828 // KAKAO Enterprise
 IP-ASN,131829 // SBI SAVINGS BANK
 IP-ASN,131830 // Institute for Basic Science
+IP-ASN,131831 // APNIC 32-bit ASN block
 IP-ASN,131833 // Kia Corporation
 IP-ASN,131834 // LeeKo
 IP-ASN,131835 // samyangfoods.co
@@ -841,7 +845,10 @@ IP-ASN,152231 // Quantil, Inc. Korea
 IP-ASN,152232 // kt cloud Co., Ltd
 IP-ASN,152233 // trizn inc.
 IP-ASN,152234 // GYEONGGI TRANSPORT CORPORATION
+IP-ASN,152271 // APNIC ASN block
+IP-ASN,152274 // SamsungSDS Inc.
 IP-ASN,152275 // Korea Power Exchange
+IP-ASN,152276 // APNIC ASN block
 IP-ASN,152277 // AMKOR
 IP-ASN,152280 // MG Credit Information
 IP-ASN,152281 // SHARE.DEV Co., Ltd.
@@ -859,6 +866,7 @@ IP-ASN,152293 // HAESUNGDS
 IP-ASN,152294 // KIS Information Communication,Inc
 IP-ASN,152295 // Celltrion
 IP-ASN,152671 // SPARCS
+IP-ASN,152878 // APNIC ASN block
 IP-ASN,153589 // VOLVO GROUP KOREA CO LTD
 IP-ASN,153782 // Com2Math, Inc.
 IP-ASN,153894 // Bada Communications
@@ -868,6 +876,7 @@ IP-ASN,154270 // VOLVO GROUP KOREA CO LTD, Construction Equipment Seoul
 IP-ASN,198840 // YUJUN KIM trading as ALCLOUD
 IP-ASN,200140 // Hanseung Kim
 IP-ASN,200965 // Dongmin Lee
+IP-ASN,200983 // YoungSeo Kim
 IP-ASN,201423 // Seojun Yun
 IP-ASN,201666 // Yoonsu Son trading as YSSOFT
 IP-ASN,202002 // Jihun Lee
@@ -882,7 +891,12 @@ IP-ASN,214189 // Doyeon Lee
 IP-ASN,214510 // Rhajune Park
 IP-ASN,215343 // Minjae Kim
 IP-ASN,216425 // TEFEXIA Co., Ltd.
+IP-ASN,218018 // Jaewook Lee
+IP-ASN,218134 // Junseong Lee trading as UniLAB
+IP-ASN,218623 // Lee Wanwoo
+IP-ASN,218681 // Geonwoo Kim
 IP-ASN,218822 // Minhyeok Park
 IP-ASN,219351 // Yongun Seong
 IP-ASN,219424 // jeongmin Geum
 IP-ASN,219432 // Daun Jeong
+IP-ASN,401843 // Synthetix Labs LLC

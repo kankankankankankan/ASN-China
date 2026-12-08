@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://bgp.he.net/country/JP)
-// Last Updated: UTC 2026-12-06 22:39:35
+// Last Updated: UTC 2026-12-08 04:50:14
 // Generated from config/asn_countries.json
 
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
@@ -52,7 +52,9 @@ IP-ASN,4730 // Osaka University
 IP-ASN,4774 // A-Bone by Internet Initiative Japan Inc.
 IP-ASN,4777 // Asia Pacific Network Information Centre
 IP-ASN,4785 // xTom
+IP-ASN,5111 // Aibo Link Co., Ltd.
 IP-ASN,7257 // OTO GK
+IP-ASN,7469 // SOUTHEAST ASIA TELECOM(SG) PTE. LTD.
 IP-ASN,7500 // WIDE Project
 IP-ASN,7502 // Advanced Software Technology & Management
 IP-ASN,7503 // Air Internet Service Co.,Ltd.
@@ -159,6 +161,7 @@ IP-ASN,17529 // STARCAT Co .,LTD.
 IP-ASN,17530 // Nihon Network Service Co, .Ltd.
 IP-ASN,17534 // NSK Co.,Ltd.
 IP-ASN,17661 // NHN Cloud Japan Corporation
+IP-ASN,17674 // Internet Week 2026
 IP-ASN,17675 // PacketFabric (Japan) Co., Ltd.
 IP-ASN,17676 // SoftBank Corp.
 IP-ASN,17678 // Gunma Internet Co,.ltd
@@ -386,6 +389,7 @@ IP-ASN,38215 // Syuhei Uda
 IP-ASN,38462 // Osaki Computer Engineering Co.Ltd
 IP-ASN,38628 // HIMEJI CABLE TELEVISION CORPORATION
 IP-ASN,38629 // NTT DOCOMO BUSINESS, Inc
+IP-ASN,38630 // Natsumegu Networks, Inc.
 IP-ASN,38631 // LY Corporation
 IP-ASN,38633 // Value Core Inc.
 IP-ASN,38634 // DWANGO Co.,Ltd.
@@ -407,6 +411,7 @@ IP-ASN,38654 // INES Corporation.
 IP-ASN,38656 // Loutres
 IP-ASN,45217 // Tora Trading Services Ltd.
 IP-ASN,45672 // Koga Cable TV Co., Ltd.
+IP-ASN,45674 // BIGLOBE Inc.
 IP-ASN,45675 // JCOM Co., Ltd.
 IP-ASN,45677 // Isahaya Cable Media Co.,Ltd
 IP-ASN,45678 // ABN AMRO Clearing Tokyo Co., Ltd.
@@ -414,6 +419,7 @@ IP-ASN,45679 // Tatsumi, Tomo
 IP-ASN,45680 // DOVA Corporation
 IP-ASN,45681 // Show Corporation
 IP-ASN,45685 // Rikkyo Gakuin Rikkyo University
+IP-ASN,45686 // INTERNET MULTIFEED CO.
 IP-ASN,45687 // Minamikyusyu CableTV Net Inc.
 IP-ASN,45688 // The University of Tokyo Interfaculty Initiative in Information Studies
 IP-ASN,45689 // Convivial Net
@@ -567,6 +573,7 @@ IP-ASN,131909 // OCC Co., Ltd.
 IP-ASN,131910 // SORACOM. INC.
 IP-ASN,131911 // HONJYO CABLE VISION CO., LTD.
 IP-ASN,131912 // Cybozu,Inc.
+IP-ASN,131913 // Oedo Telecom Inc
 IP-ASN,131914 // Rakuten Group, Inc.
 IP-ASN,131915 // Hamamatsu Cable Television .Inc
 IP-ASN,131916 // Tokyo Bay Network Co.,Ltd.
@@ -627,6 +634,7 @@ IP-ASN,131989 // PFU LIMITED
 IP-ASN,132119 // TECPRESSO Inc.
 IP-ASN,132211 // FX Corporate LLC
 IP-ASN,132504 // QUALITIA Co.,Ltd
+IP-ASN,132610 // Ota Network
 IP-ASN,132827 // GATEWAY INC
 IP-ASN,133180 // Starbow Ltd.
 IP-ASN,133203 // SBI BITS Co., Ltd.
@@ -695,6 +703,7 @@ IP-ASN,150358 // Tokyo Woman's Christian University
 IP-ASN,150359 // Cable Television TOYAMA Inc.
 IP-ASN,150362 // Mamireimu Net Work's
 IP-ASN,150363 // SoftEther Corporation
+IP-ASN,150364 // BBIX, Inc.
 IP-ASN,150366 // demae-can co. ltd
 IP-ASN,150367 // Future Corp.
 IP-ASN,150368 // SERVER-G Group
@@ -739,6 +748,8 @@ IP-ASN,152875 // MEEQ Inc.
 IP-ASN,152876 // Comota Co., Ltd.
 IP-ASN,152877 // Nintendo Co., Ltd
 IP-ASN,153929 // Allied Business Inc.
+IP-ASN,154090 // FinStadiumX Co., Ltd.
+IP-ASN,154936 // TAIPEI101 NETWORK LLC
 IP-ASN,199436 // BangLong Yang
 IP-ASN,199767 // Pinjia Zhao
 IP-ASN,200455 // HOTARU NETWORK LTD.
@@ -753,6 +764,8 @@ IP-ASN,214772 // CHEN LUOAN
 IP-ASN,214968 // JIANG Zhirui
 IP-ASN,215239 // Show Corporation
 IP-ASN,215871 // xTom Japan Corporation
+IP-ASN,217898 // Haoyang Li
+IP-ASN,218097 // HAOCHEN LIU
 IP-ASN,218871 // Kazuto Nishio
 IP-ASN,219065 // CHENGYUAN HE
 IP-ASN,401474 // ENXO LLC
