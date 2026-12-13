@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://bgp.he.net/country/JP)
-// Last Updated: UTC 2026-12-12 08:01:59
+// Last Updated: UTC 2026-12-13 06:14:31
 // Generated from config/asn_countries.json
 
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
@@ -502,6 +502,7 @@ IP-ASN,59108 // KATCH NETWORK INC.
 IP-ASN,59109 // Hitachi,Ltd., Managed & Platform Services Business Division
 IP-ASN,59110 // BPS Inc.
 IP-ASN,59111 // Akita International University
+IP-ASN,59113 // RICOH JAPAN Corporation
 IP-ASN,59115 // CYBERDYNE Inc.
 IP-ASN,59116 // AIG Technologies KK
 IP-ASN,59118 // NRI SecureTechnologies, Ltd.
@@ -727,6 +728,7 @@ IP-ASN,151387 // OMURA CABLE TELEVISION K.K.
 IP-ASN,151388 // SoftEther Corporation (SE-JIKKEN-AS)
 IP-ASN,151389 // Synergy Cross Corporation
 IP-ASN,151390 // RUTILEA, Inc.
+IP-ASN,152150 // Menlo Security Japan K.K.
 IP-ASN,152184 // Tamukai Network
 IP-ASN,152324 // 3XNET Co., Ltd.
 IP-ASN,152645 // Flextech Inc.
@@ -752,7 +754,7 @@ IP-ASN,154090 // FinStadiumX Co., Ltd.
 IP-ASN,154936 // TAIPEI101 NETWORK LLC
 IP-ASN,199436 // BangLong Yang
 IP-ASN,199767 // Pinjia Zhao
-IP-ASN,200455 // HOTARU NETWORK LTD.
+IP-ASN,200455 // Pengliang Liu
 IP-ASN,201345 // Shuma Watanabe
 IP-ASN,211121 // Tiger Network Limited
 IP-ASN,211252 // Marushin K.K.
