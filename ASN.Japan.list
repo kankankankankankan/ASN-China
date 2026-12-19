@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://bgp.he.net/country/JP)
-// Last Updated: UTC 2026-12-18 20:21:11
+// Last Updated: UTC 2026-12-19 19:33:35
 // Generated from config/asn_countries.json
 
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
@@ -478,6 +478,7 @@ IP-ASN,58652 // Kochi University
 IP-ASN,58653 // UD Trucks Corporation, Volvo Information Technology Japan
 IP-ASN,58784 // Rissho University
 IP-ASN,58785 // Tohoku Gakuin University
+IP-ASN,58787 // Cyber Terakoya
 IP-ASN,58788 // Chiroro-Net Co.,Ltd.
 IP-ASN,58789 // DUNAMIS Co.,Ltd
 IP-ASN,58790 // SERVER-G Group
@@ -767,7 +768,6 @@ IP-ASN,214968 // JIANG Zhirui
 IP-ASN,215239 // Show Corporation
 IP-ASN,215871 // xTom Japan Corporation
 IP-ASN,217824 // Numlinx LLC
-IP-ASN,217898 // Haoyang Li
 IP-ASN,218097 // HAOCHEN LIU
 IP-ASN,218871 // Kazuto Nishio
 IP-ASN,219065 // CHENGYUAN HE
