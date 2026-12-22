@@ -1,5 +1,5 @@
 // ASN Information in Korea. (https://bgp.he.net/country/KR)
-// Last Updated: UTC 2026-12-21 22:51:10
+// Last Updated: UTC 2026-12-22 21:14:52
 // Generated from config/asn_countries.json
 
 IP-ASN,1237 // KISTI
@@ -586,6 +586,7 @@ IP-ASN,38434 // POLARISOFFICE
 IP-ASN,38660 // KHNP
 IP-ASN,38661 // abcle
 IP-ASN,38663 // NICEINFOMATIONSERVICE
+IP-ASN,38664 // Ulsan education   Science research institute
 IP-ASN,38667 // KakaoBank Corp.
 IP-ASN,38668 // Konkuk University Hospital
 IP-ASN,38669 // LG HelloVision Corp.
@@ -686,6 +687,7 @@ IP-ASN,46009 // YABESK
 IP-ASN,46010 // SAMJUNG DATA SERVICE
 IP-ASN,46011 // LX
 IP-ASN,46012 // Induk University
+IP-ASN,53388 // Tefexia LC
 IP-ASN,55584 // Korea Power Exchange
 IP-ASN,55585 // CAPE Investment   Securitie Co., Ltd.
 IP-ASN,55586 // THE CATHOLIC UNIVERSITY OF KOREA SONGSIM
