@@ -1,5 +1,5 @@
 // ASN Information in Korea. (https://bgp.he.net/country/KR)
-// Last Updated: UTC 2026-12-22 21:14:52
+// Last Updated: UTC 2026-12-23 21:06:04
 // Generated from config/asn_countries.json
 
 IP-ASN,1237 // KISTI
@@ -837,7 +837,7 @@ IP-ASN,152221 // YonhapnewsTV
 IP-ASN,152222 // HYUNDAI COMMERCIAL INC.
 IP-ASN,152223 // AIRZETA CO.,LTD
 IP-ASN,152224 // HYUNDAI COMMERCIAL INC.
-IP-ASN,152225 // VNTG
+IP-ASN,152225 // APNIC ASN block
 IP-ASN,152226 // PARADISE
 IP-ASN,152227 // KENTECH
 IP-ASN,152228 // Woowa Brothers Corp.
