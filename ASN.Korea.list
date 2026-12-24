@@ -1,5 +1,5 @@
 // ASN Information in Korea. (https://bgp.he.net/country/KR)
-// Last Updated: UTC 2026-12-23 21:06:04
+// Last Updated: UTC 2026-12-24 21:03:58
 // Generated from config/asn_countries.json
 
 IP-ASN,1237 // KISTI
@@ -416,7 +416,7 @@ IP-ASN,18300 // KEPCO
 IP-ASN,18302 // SK Telecom
 IP-ASN,18303 // SMARTRO
 IP-ASN,18305 // POSCO DX
-IP-ASN,18307 // SR
+IP-ASN,18307 // Korean National Railroad Administration
 IP-ASN,18308 // POONGSAN
 IP-ASN,18309 // Korea VAn Service Co.LTD
 IP-ASN,18310 // SK Broadband Co Ltd
@@ -848,6 +848,7 @@ IP-ASN,152232 // kt cloud Co., Ltd
 IP-ASN,152233 // trizn inc.
 IP-ASN,152234 // GYEONGGI TRANSPORT CORPORATION
 IP-ASN,152269 // APNIC ASN block
+IP-ASN,152270 // APNIC ASN block
 IP-ASN,152271 // APNIC ASN block
 IP-ASN,152274 // SamsungSDS Inc.
 IP-ASN,152275 // Korea Power Exchange

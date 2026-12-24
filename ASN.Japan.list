@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://bgp.he.net/country/JP)
-// Last Updated: UTC 2026-12-23 21:06:03
+// Last Updated: UTC 2026-12-24 21:03:58
 // Generated from config/asn_countries.json
 
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
@@ -183,7 +183,7 @@ IP-ASN,17905 // Commerzbank AG
 IP-ASN,17931 // Netforest,Inc.
 IP-ASN,17932 // Japan Advanced Institute of Science and Technology
 IP-ASN,17934 // National Institute of Information and Communications Technology
-IP-ASN,17936 // Cable  Television  Kani Co.,Inc.
+IP-ASN,17936 // Himawari Network Inc.
 IP-ASN,17937 // NIKKEI ADVANCED SYSTEMS INC.
 IP-ASN,17939 // miyazaki cabletelevision network Co.,LTD
 IP-ASN,17940 // CYBER LINKS Co.,Ltd.
