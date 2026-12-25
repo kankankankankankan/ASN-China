@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://bgp.he.net/country/JP)
-// Last Updated: UTC 2026-12-24 21:03:58
+// Last Updated: UTC 2026-12-25 21:08:17
 // Generated from config/asn_countries.json
 
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
@@ -722,6 +722,7 @@ IP-ASN,151377 // Solare Hotels and Resorts Co., Ltd.
 IP-ASN,151378 // Credit SAISON Co., Ltd.
 IP-ASN,151379 // OPTAGE Inc.
 IP-ASN,151380 // APNIC ASN block
+IP-ASN,151382 // Central Japan Railway Company
 IP-ASN,151383 // EZSVS Japan Co., Ltd.
 IP-ASN,151385 // Japanet Holdings Co.,Ltd.
 IP-ASN,151386 // NHN Cloud Japan Corporation
