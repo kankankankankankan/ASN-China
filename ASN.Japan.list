@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://bgp.he.net/country/JP)
-// Last Updated: UTC 2026-12-25 21:08:17
+// Last Updated: UTC 2026-12-26 19:57:04
 // Generated from config/asn_countries.json
 
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
@@ -211,6 +211,7 @@ IP-ASN,18075 // Chupicom Inc.
 IP-ASN,18076 // Institute of Advanced Media Arts and Sciences
 IP-ASN,18077 // Yamaguchi Cable Vision Co.,Ltd
 IP-ASN,18081 // Kintetsu Cable Network Co., Ltd.
+IP-ASN,18085 // Fujitsu Systems Applications & Support Limited
 IP-ASN,18087 // Toyo University
 IP-ASN,18088 // Kyuden Infocom Company Inc
 IP-ASN,18090 // IMS Corporation
