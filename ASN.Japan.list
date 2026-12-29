@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://bgp.he.net/country/JP)
-// Last Updated: UTC 2026-12-27 20:25:38
+// Last Updated: UTC 2026-12-29 00:28:11
 // Generated from config/asn_countries.json
 
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
@@ -54,7 +54,7 @@ IP-ASN,4777 // Asia Pacific Network Information Centre
 IP-ASN,4785 // xTom
 IP-ASN,5111 // Aibo Link Co., Ltd.
 IP-ASN,7257 // OTO GK
-IP-ASN,7469 // SOUTHEAST ASIA TELECOM(SG) PTE. LTD.
+IP-ASN,7469 // DODO K.K.
 IP-ASN,7500 // WIDE Project
 IP-ASN,7502 // Advanced Software Technology & Management
 IP-ASN,7503 // Air Internet Service Co.,Ltd.
